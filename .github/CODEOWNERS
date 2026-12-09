@@ -1,11 +1,12 @@
-# Member 1 - Frontend
+# Member 1 - Frontend UI and Components
 /Frontend/ @aaliya-19
 
-# Member 2 - Backend
+# Member 2 - Backend and Database
 /Backend/ @skavyashree07-jpg
 
-# Member 3 - Integration
-/Frontend/src/api/ @namratareddy-bit
+# Member 3 - Frontend-Backend API Integration
+/Frontend/src/api.ts @namratareddy-bit
 
-# Member 4 - Documentation and testing
+# Member 4 - Documentation and Testing
 /docs/ @DEEPTHI-2007
+/Frontend/src/test/ @DEEPTHI-2007
