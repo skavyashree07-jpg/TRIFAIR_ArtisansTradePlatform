@@ -207,15 +207,15 @@ export function ProductPage() {
                     <span>{t("product.symbolsHeading")}</span>
                   </span>
                   <div className="flex flex-wrap gap-2">
-                    {craft.symbols.map((sym) => (
+                      {craft.symbols.map((sym) => (
                       <span
-                        key={sym.name}
-    title={sym.meaning}
+                        key={sym}
                         className="px-2.5 py-1 text-xs rounded bg-muted text-muted-foreground font-medium"
                       >
-                        {sym.name}
+                        {sym}
                       </span>
                     ))}
+      
                   </div>
                 </div>
               )}
