@@ -148,7 +148,7 @@ export function ArtisanDetailPage() {
           <div className="flex items-center gap-2 text-xs font-semibold text-muted-foreground uppercase tracking-wider">
             <Building2 className="size-4 text-primary" aria-hidden="true" />
             <span>
-              {t("artisans.endorsedBy")}: <strong className="text-foreground">{artisan.endorsed_by}</strong>
+              {t("artisans.endorsedBy")}
             </span>
           </div>
 

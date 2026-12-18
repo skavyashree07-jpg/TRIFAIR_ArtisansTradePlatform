@@ -111,7 +111,7 @@ export function ArtisansIndexPage() {
                 <div className="flex items-center gap-1.5 text-xs text-muted-foreground pt-1">
                   <Building2 className="size-3 text-primary" aria-hidden="true" />
                   <span>
-                    {t("artisans.endorsedBy")}: <strong className="text-foreground">{artisan.endorsed_by}</strong>
+                    {t("artisans.endorsedBy")}
                   </span>
                 </div>
               </div>

@@ -47,21 +47,7 @@ export function QrPassportPanel({ product, className = "" }: QrPassportPanelProp
         </div>
       </div>
 
-      {/* Verification Details summary */}
-      {product.verified_by && (
-        <div className="text-xs text-muted-foreground space-y-1 border-t border-border/60 pt-3">
-          <div className="flex justify-between">
-            <span>{t("verify.ngoLabel")}:</span>
-            <span className="font-medium text-foreground">{product.verified_by}</span>
-          </div>
-          {product.verified_on && (
-            <div className="flex justify-between">
-              <span>{t("verify.dateLabel")}:</span>
-              <span className="font-medium text-foreground">{product.verified_on}</span>
-            </div>
-          )}
-        </div>
-      )}
+     
 
       {/* Direct link to verify page */}
       <Link
