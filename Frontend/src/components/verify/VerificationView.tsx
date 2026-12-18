@@ -105,7 +105,7 @@ export function VerificationView({ initialToken }: VerificationViewProps) {
 
       {/* Verification Input Form */}
       <section
-        aria-label={t("verify.formLabel")}
+        aria-label={t("verify.title")}
         className="village-wall-card uneven-corners p-6 sm:p-8 space-y-6"
       >
         <form onSubmit={handleSubmit} className="space-y-4">

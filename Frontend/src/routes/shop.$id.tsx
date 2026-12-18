@@ -173,8 +173,7 @@ export function ProductPage() {
                     {t("product.artisanHeading")}
                   </h2>
                   <p className="text-xs text-muted-foreground">
-                    {artisan.display_name} &bull; {artisan.village} ({t("product.endorsedBy")}:{" "}
-                    {artisan.endorsed_by})
+                    {artisan.display_name} &bull; {artisan.village}
                   </p>
                 </div>
               </div>
@@ -208,13 +207,14 @@ export function ProductPage() {
                   </span>
                   <div className="flex flex-wrap gap-2">
                       {craft.symbols.map((sym) => (
-                      <span
-                        key={sym}
-                        className="px-2.5 py-1 text-xs rounded bg-muted text-muted-foreground font-medium"
-                      >
-                        {sym}
-                      </span>
-                    ))}
+                        <span
+                          key={sym.name}
+                          className="px-2.5 py-1 text-xs rounded bg-muted text-muted-foreground font-medium"
+                          title={sym.meaning}
+                        >
+                         {sym.name}
+                  </span>
+              ))}
       
                   </div>
                 </div>
