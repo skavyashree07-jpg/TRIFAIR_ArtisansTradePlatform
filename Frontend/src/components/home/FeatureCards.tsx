@@ -73,7 +73,7 @@ export function FeatureCards() {
               <div className="pt-6 mt-4 border-t border-border/60">
                 <Link
                   to={f.to}
-                  className="tap inline-flex items-center gap-2 font-medium text-foreground hover:text-accent-foreground group"
+                  className="tap inline-flex items-center gap-2 font-medium text-foreground hover:text-[#f2b01e] group"
                 >
                   <span>{f.action}</span>
                   <ArrowRight

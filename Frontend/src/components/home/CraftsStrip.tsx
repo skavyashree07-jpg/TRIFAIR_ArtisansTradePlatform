@@ -34,7 +34,7 @@ export function CraftsStrip() {
         </h2>
         <Link
           to="/shop"
-          className="text-sm font-medium text-foreground underline underline-offset-4 hover:text-accent-foreground"
+          className="text-sm font-medium text-foreground underline underline-offset-4 hover:text-primary"
         >
           {t("pages.home.viewAllCrafts")}
         </Link>
