@@ -127,6 +127,8 @@ export function HomePage() {
 
         <PriceBar
           price={samplePrice}
+          hours={10}
+          rate={100}
           title={t("pages.home.breakdownCardTitle")}
           className="shadow-sm"
         />

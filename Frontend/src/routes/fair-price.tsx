@@ -247,6 +247,8 @@ export function FairPricePage() {
         <div className="space-y-4">
           <PriceBar
             price={priceResult}
+            hours={hours}
+            rate={rate}
             title={t("pages.home.breakdownCardTitle")}
           />
         </div>

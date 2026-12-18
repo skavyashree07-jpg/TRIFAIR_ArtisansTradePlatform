@@ -237,7 +237,7 @@ export function ProductPage() {
           {t("product.priceHeading")}
         </h2>
 
-        <PriceBar price={priceResult} />
+       <PriceBar price={priceResult} hours={product.hours} rate={product.rate} />
       </section>
     </div>
   );
