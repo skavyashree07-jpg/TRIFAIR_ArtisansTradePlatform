@@ -143,8 +143,8 @@
       "lead": "TRIFAIR does not track users, set marketing cookies, or collect personal browsing data.",
       "storageTitle": "What We Store",
       "storageDesc": "We store only your theme preference, light/dark mode, text size, high-contrast toggle, and language choice in your browser's localStorage.",
-      "noBackendTitle": "No Backend Databases",
-      "noBackendDesc": "There are no user accounts, password databases, or payment gateways. All demo operations occur client-side.",
+      "noBackendTitle": "No accounts or payments",
+      "noBackendDesc": "There are no visitor accounts or payment gateways. The only thing stored on your device is your display and language settings.",
       "clearTitle": "Resetting Settings",
       "clearDesc": "You can clear your display settings at any time by clearing your browser cache or resetting localStorage."
     },
@@ -261,7 +261,7 @@
     "stepsHeading": "Creation steps",
     "priceHeading": "Where every rupee goes for this piece",
     "qrPassportHeading": "QR Provenance Passport",
-    "qrPassportDesc": "Every physical piece carries a unique token code to verify its genuine artisan origin on-chain or via partner NGO records.",
+    "qrPassportDesc": "Every physical piece carries a unique token code. Checking it shows the partner NGO's record for this piece.",
     "tokenCode": "Provenance token",
     "verifyButton": "Verify this token on TRIFAIR",
     "labelsHeading": "Tags"
