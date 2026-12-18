@@ -124,7 +124,7 @@ export function VerificationView({ initialToken }: VerificationViewProps) {
                 value={inputCode}
                 onChange={(e) => setInputCode(e.target.value)}
                 placeholder={t("verify.placeholder")}
-                className="tap w-full rounded-xl border-2 border-input bg-background px-4 py-3 font-mono text-base uppercase text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:border-primary"
+                className="tap w-full rounded-xl border-2 border-input bg-background px-4 py-3 font-mono text-base text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:border-primary"
                 required
               />
             </div>
