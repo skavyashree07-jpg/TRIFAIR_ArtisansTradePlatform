@@ -140,7 +140,7 @@
     "privacy": {
       "title": "Privacy Notice",
       "body": "How this demo handles data. It stores only your display settings on this device.",
-      "lead": "TRIFAIR does not track users, set marketing cookies, or collect personal browsing data.",
+      "lead": "When a valid product QR code is checked, TRIFAIR records the product ID, a SHA-256 hash of the QR token, and the scan timestamp in UTC. The raw QR token, IP address, browser/device information, and user/account IDs are not stored in the scan log. The client IP may be used temporarily in memory for rate limiting. External hosting or server access logs may independently record request information.",
       "storageTitle": "What We Store",
       "storageDesc": "We store only your theme preference, light/dark mode, text size, high-contrast toggle, and language choice in your browser's localStorage.",
       "noBackendTitle": "No accounts or payments",
