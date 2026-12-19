@@ -138,7 +138,7 @@ export function FairPricePage() {
                   {t("fairPrice.hoursLabel")}
                 </label>
                 <span className="font-mono text-sm font-bold text-foreground">
-                  {hours} hrs
+                  {hours} {t("fairPrice.hoursUnit")}
                 </span>
               </div>
               <input
@@ -160,7 +160,7 @@ export function FairPricePage() {
                   {t("fairPrice.rateLabel")}
                 </label>
                 <span className="font-mono text-sm font-bold text-foreground">
-                  {formatPrice(rate, i18n.language)}/hr
+                  {formatPrice(rate, i18n.language)} {t("fairPrice.perHour")}
                 </span>
               </div>
               <input

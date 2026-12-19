@@ -349,8 +349,10 @@
     "viewProfile": "View artisan profile",
     "notFound": "Artisan not found or consent not yet granted.",
     "backToList": "← Back to Artisans",
-    "consentNotice": "All profiles are published only with informed community consent. This is a student demo with sample identities."
+    "consentNotice": "All profiles are published only with informed community consent. This is a student demo with sample identities.",
+    "noActivePieces": "No active pieces currently available from this artisan."
   },
+  
   "fairPrice": {
     "title": "Fair-Price Guide & Calculator",
     "subtitle": "Understand how transparent pricing protects artisans, eliminates exploitative middlemen, and ensures living wages.",
@@ -359,6 +361,8 @@
     "materialsLabel": "Raw materials cost",
     "hoursLabel": "Crafting hours",
     "rateLabel": "Artisan wage rate per hour",
+    "hoursUnit": "hrs",
+    "perHour": "/hr",
     "ngoLabel": "NGO community support",
     "shippingLabel": "Packaging & shipping",
     "feeLabel": "Platform upkeep fee",
