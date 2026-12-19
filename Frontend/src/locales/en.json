@@ -1,6 +1,11 @@
 {
   "banner": "Sample data and demo only. No real payments. Independent student project.",
   "skip": "Skip to main content",
+    "common": {
+    "pageError": "This page didn't load",
+    "retry": "Try again",
+    "goHome": "Go home"
+  },
   "brand": {
     "name": "TRIFAIR",
     "tagline": "Culture first. Fair price. Traced origin."

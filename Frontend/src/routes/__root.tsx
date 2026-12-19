@@ -39,6 +39,7 @@ function NotFoundComponent() {
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
+  const { t } = useTranslation();
   useEffect(() => {
     reportLovableError(error, { boundary: "tanstack_root_error_component" });
   }, [error]);
@@ -46,7 +47,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
-        <h1 className="text-xl text-foreground">This page didn't load</h1>
+        <h1 className="text-xl text-foreground">{t("common.pageError")}</h1>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button
             onClick={() => {
@@ -55,13 +56,13 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
             }}
             className="tap inline-flex items-center justify-center rounded-md bg-primary px-4 text-sm font-medium text-primary-foreground"
           >
-            Try again
+            {t("common.retry")}
           </button>
           <a
             href="/"
             className="tap inline-flex items-center justify-center rounded-md border border-input px-4 text-sm font-medium text-foreground"
           >
-            Go home
+            {t("common.goHome")}
           </a>
         </div>
       </div>
