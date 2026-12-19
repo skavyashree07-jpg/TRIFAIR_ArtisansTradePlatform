@@ -372,7 +372,9 @@
     "summaryTotal": "Final Customer Price",
     "formulaTitle": "The Open Pricing Formula",
     "formulaDesc": "total = materials + (hours × rate) + ngo + shipping + fee. Artisans set their hourly rates; raw materials cover physical inputs only.",
-    "resetDefaults": "Reset to sample values"
+    "resetDefaults": "Reset to sample values",
+    "hoursValue": "{{hours}} hrs",
+    "rateValue": "{{rate}}/hr"
   },
   "stories": {
     "title": "Oral Histories & Folk Lore",
